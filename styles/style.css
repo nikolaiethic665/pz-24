@@ -3,4 +3,12 @@ html { scroll-behavior: smooth; }
 body { margin: 0; min-width: 320px; font-family: Arial, sans-serif; color: #171717; background: #f5f4ef; }
 a { color: inherit; }
 button, input, textarea, select { font: inherit; }
-body{padding:48px}.page{max-width:640px;margin:0 auto}.form{display:grid;gap:20px;padding:32px;background:#fff;border:1px solid #aaa}.field{display:grid;gap:8px}input,textarea,button{width:100%;padding:14px;border:2px solid #171717;border-radius:0;background:#fff}textarea{min-height:150px;resize:vertical}button{background:#d8ff55;cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}/* TODO hover, focus, focus-visible, user-invalid, valid, placeholder, checked */
+body{padding:48px}.page{max-width:640px;margin:0 auto}.form{display:grid;gap:20px;padding:32px;background:#fff;border:1px solid #aaa}.field{display:grid;gap:8px}input,textarea,button{width:100%;padding:14px;border:2px solid #171717;border-radius:0;background:#fff}textarea{min-height:150px;resize:vertical}button{background:#d8ff55;cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}
+
+.field input:hover, button:not(:disabled):hover { border-color: #425d9b; }
+.field input:focus, button:focus-visible, .check input:focus-visible { outline: 3px solid #325c9a; outline-offset: 2px; }
+.field input:required:user-invalid { border-color: #ab273a; }
+.field input:required:valid { border-color: #237848; }
+button:disabled { background: #d9dde4; color: #464d57; cursor: not-allowed; }
+.check input:checked + span { color: #1c6742; font-weight: 700; }
+.field input::placeholder { color: #636b78; }
